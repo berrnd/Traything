@@ -26,17 +26,17 @@ I personally use this to conveniently control my smart home and many more things
 
 Please use the [Issue Tracker](https://github.com/berrnd/Traything/issues/new/choose) for any requests.
 
-## How to install
+## How to Install
 
 Traything is a portable application, just unpack the [latest release](https://github.com/berrnd/Traything/releases/latest) and launch `Traything.exe`.
 
-## How to update
+## How to Update
 
 Just overwrite everything with the [latest release](https://github.com/berrnd/Traything/releases/latest) while keeping `Traything.xml` (in this file any configuration is stored).
 
 ## Contributing / Say Thanks
 
-Any help is welcome, feel free to contribute anything which comes to your mind or see [https://berrnd.de/say-thanks](https://berrnd.de/say-thanks?project=Traything) if you just want to say thanks.
+See [https://berrnd.de/say-thanks](https://berrnd.de/say-thanks?project=Traything) if you just want to say thanks or [Contributing](https://github.com/berrnd/Traything?tab=contributing-ov-file#contributing-ov-file) for anything else.
 
 ## Roadmap
 
@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/10f4de1d-9a97-4603-8b4d-abebc0b82c64
 
 ## How to build
 
-You will need Visual Studio 2022. All dependencies are included or available via NuGet.
+You will need Visual Studio 2026. All dependencies are included or available via NuGet.
 
 ## License
 
