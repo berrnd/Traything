@@ -50,7 +50,7 @@ There is none. The progress of a specific bug/enhancement is always tracked in t
 
 ![edit-item](https://github.com/berrnd/Traything/raw/main/.github/publication_assets/edit-item.png "edit-item")
 
-https://github.com/user-attachments/assets/10f4de1d-9a97-4603-8b4d-abebc0b82c64
+https://github.com/user-attachments/assets/f2aa9f53-5bfa-4991-a1e2-42bb5e25f0c0
 
 ## How to build
 
